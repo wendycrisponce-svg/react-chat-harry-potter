@@ -1,0 +1,4 @@
+# Configuración de Netlify (también se puede cargar a mano en el panel del sitio).
+[build]
+  command = "npm run build"
+  publish = "dist"
